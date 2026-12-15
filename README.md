@@ -1,4 +1,4 @@
-Technical founder of MineralScout.ai, a production Gemini agent workflow for mineral rights acquisition. 6 years at Capital One. Named inventor on US Patent.
+Technical founder of MineralScout.ai, a production Gemini agent workflow for mineral rights acquisition. 6 years at Capital One. Named inventor on US Patent 12,764,095.
 
 <!--
 **LupercalCAT/LupercalCAT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
